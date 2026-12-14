@@ -22,5 +22,5 @@ Primadonna, Tathnar e V fanno i furtivi.
 
 La notte fanno un stakeout vicino al possibile prossimo target. Vedono un secondo Granadin arrivare.
 
-La banda del pane è una creatura mutaforma, "Te".
+La banda del pane è una creatura mutaforma, [[Te (Banda del Pane)]].
 Decidiamo di farlo tornare in città, farlo "lavorare" con padre Trivia e ricevere la sua punizione. 

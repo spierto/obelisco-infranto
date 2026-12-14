@@ -29,7 +29,7 @@ Sacchetto di gemme minori
 C'è ancora tempo per il tribunale, quindi ci dividiamo: Granadin e Primadonna vanno a Villa Shinnan, mentre Zelphyra e V vanno in biblioteca.
 
 G&P arrivano alla villa. C'è una ragazza che sta portando un cavallo sellato. 
-Tsua Shinnan li accoglie, gli chiede il motivo per la visita, poi lascia il cavallo (Zuccherino) e poi li accompagna dentro.
+Tsua Shinnan ([[Famiglia Shinnan]]) li accoglie, gli chiede il motivo per la visita, poi lascia il cavallo (Zuccherino) e poi li accompagna dentro.
 Granadin prova a mentire, ma Tsua li riconduce fuori e dice che Elsa era sua amica, che stava con un tizio chiamato Chad, un umano dai lunghi capelli rossi intrecciati, cicatrice su un'occhio, barba, che sta sempre a "Lo stivale infangato" nel nido del mendicante.
 Era andato a mancare un fermaglio di smeraldo della madre. Qualche collana d'oro e qualche orecchino.
 G&P dicono che continueranno le investigazioni.
@@ -47,7 +47,7 @@ Leggenda del cavaliere di bronzo: un umano che servì un antico drago metallico,
 Leggenda di una maga antica che cercò di diventare un drago: il rituale durò per 7 giorni e al settimo giorno la sua torre fu trovata vuota. Sul pavimento solo il suo mantello bruciato, molto sangue e una scaglia dorata, ma nessuno sa cosa sia successo.
 
 Ci ritroviamo al palazzo di giustizia.
-Incontriamo Goraan che ci dice di voler rimanere con sir Lanniver per espiare i suoi peccati e ci saluta.
-Nell'udienza, Sildar dice che è colpevole. Sir Lanniver gli toglie i titoli nobiliari e gli dà 1 anno di community service a Phandalin.
-Per Iarno 3 anni di prigione e via i titoli nobiliari.
+Incontriamo Goraan che ci dice di voler rimanere con [[Sir Lanniver Strayl]] per espiare i suoi peccati e ci saluta.
+Nell'udienza, [[🤺 Sildar Hallwinter]] dice che è colpevole. Sir Lanniver gli toglie i titoli nobiliari e gli dà 1 anno di community service a Phandalin.
+Per [[👺 Bastone di Vetro (Iarno Albrek)]] 3 anni di prigione e via i titoli nobiliari.
 Granadin e Primadonna protestano, e Granadin di brutto, tanto che viene arrestato.

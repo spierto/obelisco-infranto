@@ -10,7 +10,7 @@ Da suo figlio:
 - Hanno preso possesso de [[🏪 Il Gigante Addormentato]], dove gli scagnozzi vanno a bere
 - Il capo, [[👺 Bastone di Vetro (Iarno Albrek)]], invece, risiede in villa.
 
-Quest [[Quest/Finite/Quest. I Marchi Rossi]]
+Quest [[Quest. I Marchi Rossi]]
 
 Membri conosciuti:
 

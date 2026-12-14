@@ -8,7 +8,7 @@ Primadonna segue il party dal [[🧐Borgomastro Harbin]], un banchiere.
 Yarno non ha dato notizie di sé, era andato a Neverwinter.
 
 [[👺I Marchi Rossi]] non hanno MAI minacciato il borgomastro. Un gruppo di mercenari che non dà fastidio a nessuno.
-Assalti dalle parti di Wyvernhall. Goblin testa allungata, ogren orco e bugbear. 100 gold per mandarli via! [[Quest/Attive/Quest. Orchi&Ogre&Bugbear]]
+Assalti dalle parti di Wyvernhall. Goblin testa allungata, ogren orco e bugbear. 100 gold per mandarli via! [[Quest. Orchi&Ogre&Bugbear]]
 
 Menziona il [[⛪ Santuario di Tymora]], la dea fortuna.
 Non è razzista, ma. Con i due tizi che sono scomparsi.

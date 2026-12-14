@@ -1,16 +1,14 @@
-
-
 Ci svegliamo.
 
 Andiamo verso Neverwinter.
-Vyerith cambia aspetto: diventa un umano normale per non dare nell'occhio.
+[[🎭 Vyerith ✨]] cambia aspetto: diventa un umano normale per non dare nell'occhio.
 
 Arriviamo a Neverwinter.
-Cimitero del culto del drago: Neverdeath.
+Cimitero del culto del drago: [[Cimitero Neverdeath]].
 
 Lasciamo Ringhio fuori, Phyr prova a fargli capire che tornerà a prenderlo.
 
-Andiamo verso il palazzo della Giustizia.
+Andiamo verso il [[Palazzo di Giustizia]].
 
 Primadonna dà una lettera a Vyerith.
 
@@ -36,7 +34,7 @@ Iarno accusa anche Sildar per uno sconto sulla pena e usa le "torture" come mone
 Phyr parla con suo zio, dice che farà una tesi sulla forgia degli incantesimi. Suo zio dice che è simile a sua madre avventuriera.
 Goraan si presenta, e ci presentiamo tutti quanti.
 
-Gundren va al Leviatano Spiaggiato.
+Gundren va a [[Il Leviatano Spiaggiato]].
 
 Sir Lanniver fa la ramanzina a Goraan, Granadin e Diaspro per aver "torturato" Iarno.
 Granadin gli chiede se faranno un'investigazione nell'Alleanza dei Lord, e lui dice di sì.
@@ -44,4 +42,4 @@ Non si può parlare con Sildar perché è sotto investigazione.
 
 Anche se ci offrono cibo di Tyr, andiamo al Leviatano Spiaggiato. Mangiamo e parliamo.
 
-Andiamo verso Milo.
+Andiamo verso [[Milo Goodbarrel (morto)]].

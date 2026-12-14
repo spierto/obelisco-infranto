@@ -23,3 +23,8 @@ Ha scelto la fede che segue per dimenticare chi era.
 Romanticamente coinvolto con [[👼Sorella Garaele]].
 
 ![diaspro-2|300](https://media.discordapp.net/attachments/1429114936331731065/1533541196931006484/Diaspro.jpg?ex=6a777489&is=6a762309&hm=1336c585e53112fe3d824fa724f05879b09748ee93303bbdc5aee3ada6c41a38&=&format=webp)
+
+[[Sessione 16 - La banda del pane]]:
+Diaspro lascia il gruppo lasciando una lettera a [[💃 Primadonna 🎭]].
+
+> Ha praticamente detto che per il momento ha deciso di lasciare il gruppo dato che si associa ad individui deplorevoli. Spera che presto Primadonna se ne renda conto. Le confessa che aveva cominciato a provare sentimenti per lei, e che spera che in futuro possano rincontrarsi per avere un'altra possibilita'

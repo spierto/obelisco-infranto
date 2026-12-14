@@ -1,7 +1,7 @@
 
 Il drago diventa fatto e riusciamo ad ucciderlo.
 
-Goraan e Granadin dicono di voler scuoiare Toxicar e Reidoth si oppone.
+Goraan e Granadin dicono di voler scuoiare Toxicar e [[Druida Reidoth 🐲]] si oppone.
 
 Reidoth è un drago di acciaio. Potrebbe avere intorno ai 400 anni.
 
@@ -25,7 +25,7 @@ Reidoth ci offre un passaggio a Cragmaw, ma prima ci riposiamo a casa di Reidoth
 Bruno era un lover di Reidoth.
 
 Primadonna ha l'ansia dei draghi non morti.
-Parliamo del mago del thay. Granadin le dice che [[Pozzo del Vecchio Gufo 🦉]] è di 4 millenni.
+Parliamo di [[Hamun Kost 🧙‍♂️]]. Granadin le dice che [[Pozzo del Vecchio Gufo 🦉]] è di 4 millenni.
 
 Granadin chiede a Bling di prendere delle scaglie di nascosto.
 

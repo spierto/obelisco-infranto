@@ -12,3 +12,20 @@ negozio sartoria del padre
 madre avventuriera
 fratello maggiore come il padre
 l'altro fratello paladino
+
+Zio: Talmir ([[Sessione 14 - Objection!]])
+
+[[Sessione 13 - Gemelli]]:
+Durante [[Quest. Ricerche per Sildar]], il party sconfigge il re di Cragmaw, che aveva un lupo, Ringhio.
+Phyr calma Ringhio e lo adotta.
+
+[[Sessione 14 - Objection!]]
+Parlando con suo zio Talmir, Phyr dice che farà una tesi sulla forgia degli incantesimi.
+Suo zio le dice che è simile a sua madre avventuriera.
+
+[[Sessione 15 - Capre]]
+Durante [[Quest. Messaggio d'Amore]], in visita a [[Milo Goodbarrel (morto)]], il party scopre che ha stretto un patto con un diavolo.
+Il diavolo in questione charma Phyr e la convince ad uccidere Milo e Bling. Una volta fatto, il charme finisce, e lei è inorridita, e fa esplodere il negozio.
+Phyr confessa ad un chierico di Tyr che ha avuto parte all'assassinio, ma sotto charme del diavolo.
+Il chierico le chiede di ripetere tutto sotto zona di verità, e lei lo fa. Il chierico dice che Tyr la assolve dai peccati e che deve fare ammenda.
+Phyr confessa tutto al party.

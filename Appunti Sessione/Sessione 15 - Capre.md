@@ -1,13 +1,13 @@
 
 Ci separiamo in vari punti:
 
-Primadonna, Zelphyra, Granadin e Bling vanno da Milo.
+Primadonna, Zelphyra, Granadin e Bling vanno da [[Milo Goodbarrel (morto)]].
 
 
 Un messaggio da Qelline Alderleaf: "Spero che la vita ti abbia portato tutta la felicità possibile."
 
 
-Fraus Il Fautore, un diavolo, dice che il tempo di Milo è finito da un pezzo.
+[[Fraus Il Fautore]], un diavolo, dice che il tempo di Milo è finito da un pezzo.
 Ci chiede di uccidere Milo ma diciamo di no, ci dà il suo biglietto da visita poi sparisce. 20 capre appaiono.
 
 Salviamo Milo, e discutiamo su come toglierlo dal contratto del diavolo.
@@ -37,7 +37,7 @@ Il chierico le chiede di ripetere tutto sotto zona di verità, e lei lo fa. Il c
 Phyr ci raggiunge e ci confessa tutto.
 Mettiamo insieme i soldi per un diamante per Bling.
 
-Andiamo da Padre Trivia, un nano vestito in modo umile ma curato.
+Andiamo da [[Padre Trivia]], un nano vestito in modo umile ma curato.
 
 Raccontiamo ciò che è successo, Phyr dice di voler andare contro il diavolo, e Primadonna le dà supporto, seguita poi da Granadin, anche se è ancora arrabbiato.
 

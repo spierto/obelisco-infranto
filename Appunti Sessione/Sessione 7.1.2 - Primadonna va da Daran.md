@@ -31,7 +31,7 @@ Daran ammette di non conoscerla bene, ma nota come sia strano che non sia stata 
 **Daran**: Si chiede se Halia faccia parte dei Marchi Rossi e se siano ancora attivi.
 
 #### Goraan
-Daran rivela di aver reclutato [[🐲 Goraan Dre Drum 🛡️]] nell’**Ordine del Guanto d’Arme**, di sistemare i non morti al Pozzo del Vecchio Gufo. [[Quest/Attive/Quest. Questione di Non-Morti]]
+Daran rivela di aver reclutato [[🐲 Goraan Dre Drum 🛡️]] nell’**Ordine del Guanto d’Arme**, di sistemare i non morti al Pozzo del Vecchio Gufo. [[Quest. Questione di Non-Morti]]
 Chiede a Primadonna di riferirgli come andranno le cose, mostrando preoccupazione per Goraan, che si trova in un momento delicato della sua vita.
 Primadonna si complimenta con Daran per aver reclutato Goraan, riconoscendo che ha il carattere adatto per l’Ordine. Descrive Goraan come impulsivo ma con buone intenzioni, sempre pronto a proteggere gli altri.
 

@@ -7,7 +7,7 @@ Diaspro guarda le stelle e suona.
 
 Goran propone dei piani "diplomatici" per sistemare i marchi rossi.
 
-Messaggio di Qellin a Milo: "Spero che la vita gli abbia portato tutta la felicità possibile." [[Quest/Finite/Quest. Messaggio d'Amore]]
+Messaggio di Qellin a Milo: "Spero che la vita gli abbia portato tutta la felicità possibile." [[Quest. Messaggio d'Amore]]
 
 Vediamo, mentre si cambia, tutte le cicatrici di Diaspro. Fruste, bruciature... Il tatuaggio del suo primo sangue.
 Goran: "Non sta a noi giudicare".
@@ -69,7 +69,7 @@ Di solito gli Zentarim non collaborano con gli altri.
 "[[👺 Bastone di Vetro (Iarno Albrek)]]" è il capo de [[👺I Marchi Rossi]]. Alto e spilungone? Mai visto. Al gigante addormentato vanno solo gli scagnozzi, ma lui è alla villa. 
 +Sacchetto di arance
 
-Avrebbe bisogno di aiuto per una questione di non morti. [[Quest/Attive/Quest. Questione di Non-Morti]]
+Avrebbe bisogno di aiuto per una questione di non morti. [[Quest. Questione di Non-Morti]]
 Può parlarci della sua giovinezza e dei suoi viaggi. Ha visitato Menzoberranzan.
 
 --

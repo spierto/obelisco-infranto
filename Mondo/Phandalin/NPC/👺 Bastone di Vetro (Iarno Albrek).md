@@ -8,3 +8,6 @@ In [[Sessione 6 - Tradimenti]] il gruppo scopre la vera identità di Bastone di 
 Dice di non saperne nulla di goblin.
 
 Lingue conosciute: comune, nanico, draconico
+
+[[Sessione 16 - La banda del pane]]:
+[[Sir Lanniver Strayl]] lo condanna a 3 anni di prigione e gli rimuove i titoli nobiliari.

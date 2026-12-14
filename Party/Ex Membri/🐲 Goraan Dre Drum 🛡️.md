@@ -9,3 +9,6 @@ Il suo clan, Durnevir "maledizione removente", era stato messo a rischio dal cul
 
 Sarnak il Nothic ha detto di lui: "Ti piacciono tutti i tuoi nemici o solo le femmine?"
 "Oh vixi vixi!"
+
+[[Sessione 16 - La banda del pane]]:
+Dopo tanti conflitti interiori e ramanzine da [[Sir Lanniver Strayl]], decide di separarsi dal party e  rimanere al [[Palazzo di Giustizia]].

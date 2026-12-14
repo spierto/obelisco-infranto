@@ -9,7 +9,7 @@ Decidiamo di picchiarli. Goraan sfonda la porta.
 
 Picchiamo tutti, rappacifichiamo il lupo (Ringhio).
 
-La tizia elfa va nella stanza di Gundren: Goraan e Granadin la seguono, e quando aprono la porta trovano due Gundren, che entrambi sanno le stesse cose.
+La tizia drow ([[🎭 Vyerith ✨]]) va nella stanza di Gundren: Goraan e Granadin la seguono, e quando aprono la porta trovano due Gundren, che entrambi sanno le stesse cose.
 
 Loot del re: biscottini per Ringhio, ritratto (taglia) di Granadin con un simbolo di un ragno. 
 
@@ -18,12 +18,12 @@ Forziere pieno di pelli.
 Granadin prende la mappa dal tavolo.
 
 Persuadiamo la tizia a ritornare normale. Sa cose. è un mutaforma.
-Vyerith
+Si presenta come Vyerith.
 
 Deal: la curiamo, lei ci dà informazioni, poi la liberiamo.
 La forgia fa oggetti brutti.
 
-Il Ragno è il secondo figlio di una famiglia drow. I secondi figli sono odiati. Vuole far vedere che ce l'ha più grosso del fratello, impressionare sua madre.
+[[❓Il Ragno]] è il secondo figlio di una famiglia drow. I secondi figli sono odiati. Vuole far vedere che ce l'ha più grosso del fratello, impressionare sua madre.
 Paga Vyerith (200mo) per le sue capacità perché voleva sapere da Gundren se c'è qualcun altro che conosce la posizione della caverna. Ma Grol l'ha torturato per tantissimo tempo ma non ha mai parlato.
 Dice che è un mago fallito.
 

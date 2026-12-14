@@ -1,5 +1,5 @@
 
-Reidoth si trasforma in un lupo e corre vero Favric.
+[[Druida Reidoth 🐲]] si trasforma in un lupo e corre vero [[Favric]], che ha il suo Bruno.
 Goraan la segue per un po', ma non riesce a starle dietro, quindi torna indietro. Anche il tasso Taeg fa la stessa cosa.
 
 Phyr cerca dell'alcool, non lo trova, ma trova
@@ -35,9 +35,7 @@ Parliamo di cosa dire al drago.
 
 Ci avviamo: prendiamo dei corpi morti dei cultisti. 
 
-
-Salve, grande drago.
-Potrei avere l'onore di conoscere il vostro nome? Toxicar
+Il nome del drago è Toxicar.
 
 Portiamo un'offerta con noi.
 pietre, corpi.
@@ -54,7 +52,7 @@ Aspettiamo Reidoth che torna dopo un'oretta.
 
 Le tensioni sono alte.
 Goraan la chiama stolta.
-Primadonna si scusa e le fà una roba benefica che le dà 1d4 o qualcosa così.
+Primadonna si scusa e lei le fa una roba benefica che le dà 1d4 o qualcosa così.
 
 Pensando alle "erbe benefiche", Goraan e Primadonna pensano ad un piano idiota: drogare il drago.
 

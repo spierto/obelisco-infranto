@@ -1,0 +1,1 @@
+Secondo [[Vixie Balazaar 🐲]], è il luogo in cui è presente il [[🐲 Culto del Drago]].

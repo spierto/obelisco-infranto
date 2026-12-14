@@ -13,8 +13,8 @@ Rankings:
 Secondo Vixie, il "covo" del culto è al Cimitero di Neverwinter.
 
 Membri:
-Vixie - Ala di Drago (forse reedemed?)
-Favrick (forse reedemed?)
+[[Vixie Balazaar 🐲]] - Ala di Drago (forse reedemed?)
+[[Favric]] (forse reedemed?)
 Brombadin Eitri
 
 

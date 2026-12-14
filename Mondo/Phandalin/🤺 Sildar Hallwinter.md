@@ -6,3 +6,7 @@ Fa parte dell'[[🫅 Alleanza dei Lord]].
 Era romanticamente coinvolto con [[👺 Bastone di Vetro (Iarno Albrek)]] prima di scoprire del suo tradimento.
 
 [[Quest/Attive/Quest. Ricerche per Sildar]]
+
+[[Sessione 16 - La banda del pane]]:
+Sildar si dichiara colpevole nel processo contro Iarno.
+[[Sir Lanniver Strayl]] gli toglie i titoli nobiliari e gli dà 1 anno di community service a Phandalin.
