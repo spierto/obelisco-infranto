@@ -16,7 +16,7 @@ Dice che PD è destinata alla grandezza, ma c'è un intoppo (il tizio incappucci
 Fierna dice che Gautier&Valentine le hanno dato in cambio le anime delle maschere e quindi l'anima di PD è sua. Vuole che lei si dia completamente a lei. "Non voglio combatterti, o possederti" "Hai così un bel corpo"
 
 PD torna verso il centro, poi va verso il tizio, che ha una scimitarra in grembo, che fa un inchino verso di lei, e lei ricambia.
-Il suo nome è Ithren, protettore dello Shadowar. Principe Netherese.
+Il suo nome è Ithraen, protettore dello Shadowar. Principe Netherese.
 "Colui che ci trovò tanti tanti anni fa, ci donò a te, e noi provammo, seppur in misura minore, a donarti una frazione del nostro potere, affinché tu potessi prevalere in battaglia, sopravvivere e portare a compimento il nostro destino."
 "Ahimè, abbiamo trovato interferenze all'interno di questa mente, non ci hanno permesso di proferir parola fino ad oggi."
 Qual è il destino?
