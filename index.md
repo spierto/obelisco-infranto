@@ -1,7 +1,3 @@
----
-title: Obelisco Infranto
----
-
 # Obelisco Infranto
 
 Appunti e storie della campagna.
