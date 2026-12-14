@@ -1,0 +1,1 @@
+era un criminale: nato proprietà di un gruppo di ladri. Ha iniziato ad interessarsi ai gioielli. Un chierico di Tymora si è interessato a Bling e gli ha insegnato il mestiere di mercante. Ora "viaggia con il gruppo di avventurieri più abile".

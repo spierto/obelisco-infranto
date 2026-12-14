@@ -1,0 +1,2 @@
+
+Si è ammalato.
