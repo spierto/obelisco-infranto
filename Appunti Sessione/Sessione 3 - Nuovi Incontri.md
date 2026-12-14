@@ -8,7 +8,7 @@ Primadonna segue il party dal [[🧐Borgomastro Harbin]], un banchiere.
 Yarno non ha dato notizie di sé, era andato a Neverwinter.
 
 [[👺I Marchi Rossi]] non hanno MAI minacciato il borgomastro. Un gruppo di mercenari che non dà fastidio a nessuno.
-Assalti dalle parti di Wyvernhall. Goblin testa allungata, ogren orco e bugbear. 100 gold per mandarli via! [[Quest#^082e8a]]
+Assalti dalle parti di Wyvernhall. Goblin testa allungata, ogren orco e bugbear. 100 gold per mandarli via! [[Quest/Attive/Quest. Orchi&Ogre&Bugbear]]
 
 Menziona il [[⛪ Santuario di Tymora]], la dea fortuna.
 Non è razzista, ma. Con i due tizi che sono scomparsi.
@@ -51,7 +51,7 @@ I marchi rossi sono dalla taverna [[🏪 Il Gigante Addormentato]], tizio Greshk
 
 Granadin chiede chi può essere un segugio. Toblen risponde di chiedere a [[👴 Daran Edermath]] l'ex avventuriero.
 
-Syldar chiede un favore: ha paura che Yarno sia stato rapito o che ne abbia avuto a che fare. Chiede di fargli sapere se troviamo Yarno, anche il suo cadavere. Ci offre una ricompensa: 200 monete d'oro. E da lui personalmente, 500 monete se trovano Gundren. [[Quest#^17a27b]]
+Syldar chiede un favore: ha paura che Yarno sia stato rapito o che ne abbia avuto a che fare. Chiede di fargli sapere se troviamo Yarno, anche il suo cadavere. Ci offre una ricompensa: 200 monete d'oro. E da lui personalmente, 500 monete se trovano Gundren. [[Quest/Attive/Quest. Ricerche per Sildar]]
 
 Primadonna per sdebitarsi offre il suo aiuto e la invitano nel party.
 

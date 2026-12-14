@@ -5,4 +5,4 @@ Fa parte dell'[[🫅 Alleanza dei Lord]].
 
 Era romanticamente coinvolto con [[👺 Bastone di Vetro (Iarno Albrek)]] prima di scoprire del suo tradimento.
 
-[[Quest#^a244e4]]
+[[Quest/Attive/Quest. Ricerche per Sildar]]

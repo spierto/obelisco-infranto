@@ -6,7 +6,7 @@ Sembra che [[👺I Marchi Rossi]] non le stiano chiedendo il pizzo. Lei dice che
 "solo perché non mi lamento non vuol dire che non sono soggetta a loro."
 Sembra avere secondi fini.
 
-Quest: [[Quest#^4d1185]]
+Quest: [[Quest/Finite/Quest. I Marchi Rossi]]
 
 
 Conosciuta da [[🪨 Diaspro 🚑]] come Alina, faceva parte de [[🦹‍♀️ Le Lame di Grilaia]].

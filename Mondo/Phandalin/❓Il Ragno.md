@@ -1,7 +1,7 @@
 Entità di cui ancora non si sa niente, a parte che è un nome abbastanza temuto da [[👺I Marchi Rossi]].
 Viene sempre menzionato insieme a dei Bugbear che dovrebbe aver mandato. Questi bugbear saprebbero come arrivare alla miniera ([[❔Indizi dei nani]]).
 
-[[Quest#^50bdf9]]
+[[Quest/Attive/Quest. Il Ragno]]
 
 Mandò una lettera a [[👺 Bastone di Vetro (Iarno Albrek)]]:
 

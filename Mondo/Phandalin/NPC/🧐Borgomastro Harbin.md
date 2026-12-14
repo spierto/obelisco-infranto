@@ -1,4 +1,4 @@
 - Banchiere
 - Minacciato da [[👺I Marchi Rossi]]
 
-Quest: [[Quest#^594db9]]
+Quest: [[Quest/Finite/Quest. I Marchi Rossi]]

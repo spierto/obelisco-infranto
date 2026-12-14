@@ -63,7 +63,7 @@ Granadin bisbiglia a Primadonna che secondo lui è successo qualcosa con Garaele
 
 Granadin propone un'uscita a 4 a Diaspro.
 
-Diaspro ha il pettine per la Banshee. Primadonna racconta a Zelphyra della Banshee e di Beaugentle. ([[Quest#^34b91a]])
+Diaspro ha il pettine per la Banshee. Primadonna racconta a Zelphyra della Banshee e di Beaugentle. ([[Quest/Finite/Quest. Banshee]])
 
 Zelphyra si "triggera" alla parola di Beaugentle, e si ricorda che Beaugentle avesse una torre magica che si spostava. Il libro dei suoi incantesimi è molto ricercato perché gli ultimi incantesimi che ha scritto prima di morire sono stati tutti compilati all'interno di questo libro. Era originariamente custodito nella scuola delle meraviglie ma poi è stato rubato.
 

@@ -41,7 +41,7 @@ Granadin ha pietà di un tizio perché pensa ad Elsa e che non vuole avere le ma
 Uno di loro prova a grapplare Primadonna. Goraan: solo io posso lanciarla.
 
 Liberiamo i prigionieri.
-Mirna, la moglie di Tell, è tra loro. I Marchi Rossi li hanno portati qui. A Thundertree ci ha lasciato un gioiello, per avere salvato la sua vita e i figli. [[Quest#^41c9ac]]
+Mirna, la moglie di Tell, è tra loro. I Marchi Rossi li hanno portati qui. A Thundertree ci ha lasciato un gioiello, per avere salvato la sua vita e i figli. [[Quest/Attive/Quest. Amuleto Nascosto]]
 
 Granadin offre i mantelli ai prigionieri.
 
